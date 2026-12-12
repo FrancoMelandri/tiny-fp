@@ -1,14 +1,14 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFramework>net8.0</TargetFramework>
+		<TargetFramework>net10.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>disable</Nullable>
 		<RootNamespace>TinyFp</RootNamespace>
 		<IsPackable>true</IsPackable>
 		<PackageDescription>Tiny functional programming library</PackageDescription>
 		<RepositoryUrl>https://github.com/FrancoMelandri/tiny-fp.git</RepositoryUrl>
-		<PackageReleaseNotes>tiny-fp to net8</PackageReleaseNotes>
+		<PackageReleaseNotes>tiny-fp to net10</PackageReleaseNotes>
 		<PackageTags>Functional Programming</PackageTags>
 	</PropertyGroup>
 
